@@ -1,5 +1,11 @@
 # SuperRetina for Retinal Image Matching
 
+## How can we match retinal fundus images with limited annotations?
+
+SuperRetina learns a keypoint detector and descriptor for retinal image matching with semi-supervised training. The detected points and their descriptors provide correspondences for fundus image registration.
+
+The repository includes a notebook for registration on FIRE. Keep the dataset split, preprocessing and geometric estimator fixed when comparing feature extractors.
+
 [![PWC](https://img.shields.io/endpoint.svg?url=https://paperswithcode.com/badge/semi-supervised-keypoint-detector-and/image-registration-on-fire)](https://paperswithcode.com/sota/image-registration-on-fire?p=semi-supervised-keypoint-detector-and)
 
 This is the official source code of our ECCV2022 paper: [Semi-Supervised Keypoint Detector and Descriptor for Retinal Image Matching](https://arxiv.org/abs/2207.07932).
@@ -75,12 +81,14 @@ We have also provided some tutorial codes showing step-by-step usage of SuperRet
 
 ## Citations
 If you find this repository useful, please consider citing:
-```
+```bibtex
 @inproceedings{liu2022SuperRetina,
-  title={Semi-Supervised Keypoint Detector and Descriptor for Retinal Image Matching},
-  author={Jiazhen Liu and Xirong Li and Qijie Wei and Jie Xu and Dayong Ding},
-  booktitle={Proceedings of the 17th European Conference on Computer Vision (ECCV)},
-  year={2022}
+  title = {Semi-supervised Keypoint Detector and Descriptor for Retinal Image Matching},
+  author = {Jiazhen Liu and Xirong Li and Qijie Wei and Jie Xu and Dayong Ding},
+  year = {2022},
+  booktitle = {ECCV},
+  pages = {593--609},
+  url = {https://arxiv.org/pdf/2207.07932}
 }
 ```
 
